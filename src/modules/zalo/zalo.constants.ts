@@ -1,0 +1,1 @@
+export const ZALO_PARTNER_GATEWAY = Symbol('ZALO_PARTNER_GATEWAY');
